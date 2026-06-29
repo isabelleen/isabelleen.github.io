@@ -1,7 +1,6 @@
 ---
-const email = "your-email@example.com";
-const linkedinUrl = "https://www.linkedin.com/in/your-handle";
-const githubUrl = "https://github.com/your-handle";
+const linkedinUrl = "https://www.linkedin.com/in/isabelle-neoh/";
+const githubUrl = "https://github.com/isabelleen";
 ---
 
 <section id="contact" class="mx-auto max-w-3xl px-4 py-20">
@@ -15,16 +14,16 @@ const githubUrl = "https://github.com/your-handle";
 
     <div class="mt-6 flex flex-wrap items-center gap-3">
       <a
-        href={`mailto:${email}`}
+        id="email-link"
+        href="#"
         class="text-lg font-medium text-sky-600 underline-offset-4 hover:underline dark:text-sky-400"
       >
-        {email}
+        Email me
       </a>
 
       <button
         id="copy-email"
         type="button"
-        data-email={email}
         class="inline-flex items-center gap-1.5 rounded-md border border-slate-300 px-3 py-1.5 text-sm text-slate-700 transition hover:bg-slate-100 focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:outline-none dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
       >
         <svg
