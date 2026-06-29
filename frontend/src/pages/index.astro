@@ -1,0 +1,27 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/Nav.astro";
+import Hero from "../components/Hero.astro";
+import About from "../components/About.astro";
+import Contact from "../components/Contact.astro";
+
+const year = new Date().getFullYear();
+---
+
+<Layout>
+  <Nav />
+
+  <main>
+    <Hero />
+    <About />
+    <Contact />
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800">
+    <div
+      class="mx-auto max-w-3xl px-4 py-8 text-sm text-slate-500 dark:text-slate-400"
+    >
+      © {year} Your Name. Built with Astro &amp; Tailwind CSS.
+    </div>
+  </footer>
+</Layout>
